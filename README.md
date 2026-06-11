@@ -51,6 +51,22 @@ The dataset contains Netflix customer information including:
 
 ---
 
+## 📖 Detailed Dataset Documentation
+
+This project includes comprehensive dataset documentation covering:
+
+- Business Context
+- Dataset Features
+- Exploratory Analysis Areas
+- Key Findings
+- Business Challenges
+- Recommendations
+- Conclusion
+
+📄 **Read Full Documentation:** [dataset_description.md](dataset_description.md)
+
+---
+
 # 🎯 Business Problem
 
 Streaming platforms need to understand customer behavior to:
